@@ -28,13 +28,7 @@ export default function FaqSection({ items }: FaqSectionProps) {
       style={{ borderTop: 'var(--border-width) solid var(--border)' }}
     >
       <div className="site-container flex flex-col gap-8">
-        <div className="flex flex-col gap-2">
-          <span className="badge-soft w-fit">Dúvidas frequentes</span>
-          <h2>Respostas diretas para preparar sua aula</h2>
-          <p className="text-muted m-0">
-            Digite uma palavra (como internet, gratuito ou pen drive) para encontrar o que procura.
-          </p>
-        </div>
+        <h2>Dúvidas rápidas</h2>
 
         <div className="relative max-w-xl">
           <label htmlFor="faq-search" className="sr-only">

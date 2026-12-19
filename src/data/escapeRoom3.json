@@ -7,40 +7,40 @@
   "githubUrl": "https://github.com/gabriel-micael-edu",
   "linkedinUrl": "https://www.linkedin.com/in/gabriel-micael",
   "privacyPolicyUrl": "/Politica%20de%20Privacidade%20-%20Escape%20Room.pdf",
-  "institutionalLine": "Feito por quem vive a escola: PIBID Matemática • IFRJ Campus Volta Redonda (2025–2027) | LiberaEdTech",
-  "footerInstitutional": "O Escape Room (Oficial) foi criado no âmbito do PIBID (Programa Institucional de Bolsa de Iniciação à Docência), uma iniciativa do Governo Federal gerida pela CAPES, no IFRJ Campus Volta Redonda, com apoio técnico da LiberaEdTech.",
+  "institutionalLine": "PIBID Matemática • IFRJ Volta Redonda | LiberaEdTech",
+  "footerInstitutional": "Criado no PIBID Matemática (IFRJ Campus Volta Redonda • CAPES) com apoio da LiberaEdTech.",
   "hero": {
-    "tag": "Para professores • Gratuito & Offline",
-    "title": "Professor, transforme sua aula em um Escape Room",
-    "subtitle": "Sem depender da internet da escola. Sem perder horas preparando. Pronto para engajar sua turma em minutos, direto no projetor.",
-    "primaryCta": "Baixar grátis na Microsoft Store",
+    "tag": "Gratuito & Offline • Windows",
+    "title": "Transforme sua aula em um Escape Room",
+    "subtitle": "Sem internet na escola. Pronto em minutos, direto no projetor.",
+    "primaryCta": "Baixar grátis",
     "secondaryCta": "Ver como funciona",
-    "screenshotCaption": "Escolha o melhor visual para o projetor ou notebook da escola.",
+    "screenshotCaption": "Alternância instantânea entre tema claro e escuro.",
     "lightImageFile": "/screenshots/home-claro.webp",
-    "lightImageAlt": "Tela inicial do Escape Room (Oficial) 3.0 no tema claro, com cartões principais e botões de ajuda",
+    "lightImageAlt": "Tela inicial do Escape Room (Oficial) 3.0 no tema claro",
     "darkImageFile": "/screenshots/home-escuro.webp",
-    "darkImageAlt": "Tela inicial do Escape Room (Oficial) 3.0 no tema escuro esmeralda, ideal para projetores"
+    "darkImageAlt": "Tela inicial do Escape Room (Oficial) 3.0 no tema escuro"
   },
   "benefits": [
     {
       "id": "offline",
       "icon": "wifi-off",
-      "title": "100% offline na escola",
-      "description": "Vídeos, imagens, senhas e cronômetros rodam sem Wi-Fi. Sua aula não para se a internet cair."
+      "title": "100% offline",
+      "description": "Vídeos, senhas e cronômetros rodam sem Wi-Fi."
     },
     {
       "id": "sem-curva",
       "icon": "help-circle",
-      "title": "Zero curva de aprendizado",
-      "description": "Cada tela traz o botão ? explicando cada função, além do Tutorial Guiado com 9 módulos e 62 passos curtos.",
+      "title": "Fácil de usar",
+      "description": "Botão ? em cada tela e 62 passos curtos.",
       "helpTipId": "tour-tela-inicial",
-      "helpTipLabel": "Entender como funciona o Tutorial Guiado e o botão de ajuda"
+      "helpTipLabel": "Entender o Tutorial Guiado e o botão ?"
     },
     {
       "id": "leve",
       "icon": "feather",
-      "title": "Leve para PC escolar simples",
-      "description": "Baixo uso de memória, modo sem mídia opcional e Simulador ao Vivo para testar tudo antes da turma entrar.",
+      "title": "Leve no PC escolar",
+      "description": "Modo sem mídia opcional e Simulador ao Vivo.",
       "helpTipId": "modo-sem-midia",
       "helpTipLabel": "Entender o modo sem mídia opcional"
     }
@@ -48,73 +48,73 @@
   "tourTabs": [
     {
       "id": "tela-inicial",
-      "label": "Tela Inicial & Ajuda",
-      "title": "Tudo organizado em uma tela limpa, com ajuda em 1 clique",
+      "label": "Tela Inicial",
+      "title": "Tudo em uma tela limpa",
       "bullets": [
-        "Os 5 cartões principais dão acesso rápido a Iniciar a atividade, Configurações Gerais, Personalização, Alterar arquivos de fontes e Informações do programa.",
-        "A barra inferior reúne Tutorial, Acessibilidade, Mudar tema, Verificar atualização, Avaliar o programa e Sugerir recursos.",
-        "Conte com o Tutorial Guiado (9 módulos e 62 passos curtos), o botão ? de ajuda imediata e a troca entre Tema Claro e Escuro."
+        "5 cartões principais com acesso imediato.",
+        "Barra inferior completa: Tutorial, Acessibilidade e tema.",
+        "Botão ?, 62 passos guiados e Tema Claro/Escuro."
       ],
-      "classroomTip": "Antes de abrir o projetor, clique em Mudar tema e escolha o visual mais nítido para a iluminação da sua sala.",
+      "classroomTip": "Escolha o tema mais nítido para a luz da sua sala.",
       "imageFile": "/screenshots/home-escuro.webp",
-      "imageAlt": "Tela inicial do Escape Room (Oficial) 3.0 com 5 cartões principais e barra de utilidades",
+      "imageAlt": "Tela inicial do Escape Room (Oficial) 3.0",
       "helpTipId": "tour-tela-inicial"
     },
     {
       "id": "painel-senhas",
       "label": "Painel de Senhas",
-      "title": "Acompanhe até 6 equipes em tela cheia, sem complicação",
+      "title": "Até 6 equipes em tela cheia",
       "bullets": [
-        "Gerencie até 6 equipes (Rosa, Azul, Verde, Amarelo, Roxo e Laranja) com cronômetros e senhas individuais e placar de acertos (ex.: Acertos: 2 / 3).",
-        "Controles claros para o professor: INICIAR, PAUSAR e REINICIAR globais, penalidades em 1 clique (2m, 3m, 5m), além de Pausar, + Tempo e Reverter em cada equipe.",
-        "Ao fim do vídeo inicial o painel abre sozinho em tela cheia e ainda exibe o carrossel de pistas (Imagens) sem sair da tela."
+        "6 equipes coloridas com cronômetro e placar.",
+        "Penalidades (2m, 3m, 5m), + Tempo e Reverter.",
+        "Abre em tela cheia com carrossel de pistas."
       ],
-      "classroomTip": "Clicou na penalidade errada sem querer? Use o botão Reverter no cartão da equipe para devolver o tempo na hora.",
+      "classroomTip": "Errou a penalidade? Clique em Reverter.",
       "imageFile": "/screenshots/painel-senhas.webp",
-      "imageAlt": "Painel de Senhas com 6 equipes coloridas, cronômetros individuais, placar Acertos 2/3 e carrossel de imagens",
+      "imageAlt": "Painel de Senhas com 6 equipes coloridas",
       "helpTipId": "tour-painel-senhas",
       "hasSimulator": true
     },
     {
       "id": "configuracoes",
       "label": "Configurações",
-      "title": "Adapte regras e tempos para qualquer disciplina em minutos",
+      "title": "Regras prontas em minutos",
       "bullets": [
-        "Escolha de 1 a 6 equipes ativas (padrão 6), defina a meta de acertos no painel principal (padrão 3) e personalize cada senha.",
-        "Ative ou desative a Segunda Chance opcional (padrão Sim, 15 min e 1 acerto) e ajuste o tempo principal (padrão 50 min).",
-        "Defina de 1 a 6 opções de penalidade (padrão 2, 3 e 5 min) e conte com o botão Restaurar Padrão. Tudo fica salvo localmente."
+        "De 1 a 6 equipes ativas e senhas livres.",
+        "Segunda Chance opcional e tempos ajustáveis.",
+        "1 a 6 penalidades e Restaurar Padrão."
       ],
-      "classroomTip": "Para aulas mais curtas de 1 tempo, reduza o cronômetro principal para 25 ou 30 minutos e mantenha apenas 1 ou 2 equipes na meta.",
+      "classroomTip": "Ajuste o tempo para aulas de 1 ou 2 tempos.",
       "imageFile": "/screenshots/configuracoes-partida.webp",
-      "imageAlt": "Tela de Configurações da Partida com senhas das 6 equipes, regras de liberação, tempos e penalidades",
+      "imageAlt": "Tela de Configurações da Partida",
       "helpTipId": "tour-configuracoes"
     },
     {
       "id": "personalizacao",
-      "label": "Personalização & Pen Drive",
-      "title": "Deixe o jogo com a cara da sua escola e leve no pen drive",
+      "label": "Personalização",
+      "title": "Com a cara da sua escola",
       "bullets": [
-        "A Central de Personalização organiza tudo em 5 abas: Logomarcas, Textos, Aparência, Equipes e Animações & Perfis.",
-        "Inclua a logo da escola, edite título, subtítulo, instituição, ano/turma, boas-vindas, créditos e mensagens de Início e Vitória com Pré-visualização ao Vivo.",
-        "Exporte perfis portáveis (.zip) para preparar a aula em casa e abrir em qualquer computador da escola usando apenas um pen drive."
+        "5 abas para logo, textos, cores e equipes.",
+        "Pré-visualização ao vivo de cada ajuste.",
+        "Exporte em .zip para levar no pen drive."
       ],
-      "classroomTip": "Prepare um perfil .zip diferente para cada turma ou disciplina e importe em segundos antes do início da aula.",
+      "classroomTip": "Crie um perfil .zip para cada turma.",
       "imageFile": "/screenshots/central-personalizacao.webp",
-      "imageAlt": "Central de Personalização com abas de Logomarcas, Textos, Aparência, Equipes e Animações & Perfis com pré-visualização ao vivo",
+      "imageAlt": "Central de Personalização com pré-visualização ao vivo",
       "helpTipId": "tour-personalizacao"
     },
     {
       "id": "acessibilidade",
-      "label": "Acessibilidade & VLibras",
-      "title": "Recursos inclusivos prontos para toda a turma participar",
+      "label": "Acessibilidade",
+      "title": "Inclusão pronta para a turma",
       "bullets": [
-        "Alto contraste (WCAG AAA) sobre o tema claro ou escuro e tamanho da fonte ajustável de 85% a 160% sem cortar textos.",
-        "Tradução em VLibras (Hover): ao passar o mouse sobre qualquer texto ou botão, o conteúdo é enviado ao intérprete VLibras (Gov.br).",
-        "Destacar o mouse exibe um anel visual ampliado ao redor do cursor para facilitar a leitura no projetor."
+        "Alto contraste (WCAG AAA).",
+        "Fonte escalável de 85% a 160%.",
+        "VLibras no hover (Gov.br) e destaque do mouse."
       ],
-      "classroomTip": "Combine fonte em 125% com o destaque do mouse quando estiver explicando as regras no fundo da sala.",
+      "classroomTip": "Use fonte 125% e destaque do mouse no projetor.",
       "imageFile": "/screenshots/acessibilidade-vlibras.webp",
-      "imageAlt": "Painel de Acessibilidade aberto junto ao intérprete virtual VLibras do Gov.br",
+      "imageAlt": "Painel de Acessibilidade com intérprete VLibras",
       "helpTipId": "tour-acessibilidade"
     }
   ],
@@ -136,22 +136,22 @@
     {
       "number": 1,
       "title": "Baixe grátis",
-      "description": "Abra a Microsoft Store no Windows e busque por Escape Room (Oficial) ou use o Store ID 9NLQD4VZZWQ0."
+      "description": "Na Microsoft Store pelo código 9NLQD4VZZWQ0."
     },
     {
       "number": 2,
-      "title": "Monte sua aula no seu ritmo",
-      "description": "Defina senhas, tempos, penalidades e a logo da escola — ou exporte o perfil .zip para levar no pen drive."
+      "title": "Monte sua aula",
+      "description": "Ajuste senhas, tempos e logo da escola."
     },
     {
       "number": 3,
-      "title": "Teste antes da turma entrar",
-      "description": "Use o Tutorial Guiado e o Simulador ao Vivo para validar cada etapa com tranquilidade."
+      "title": "Teste antes",
+      "description": "Valide tudo no Simulador ao Vivo."
     },
     {
       "number": 4,
       "title": "Projete em sala",
-      "description": "Conduza o Painel de Senhas em tela cheia, sem depender da internet da escola."
+      "description": "Conduza em tela cheia, sem internet."
     }
   ],
   "inclusionItems": [
@@ -159,25 +159,25 @@
       "id": "alto-contraste",
       "icon": "contrast",
       "title": "Alto contraste (WCAG AAA)",
-      "description": "Cores e bordas reforçadas sobre o tema claro ou escuro para máxima leitura em salas iluminadas ou projetores."
+      "description": "Cores e bordas reforçadas para qualquer projetor."
     },
     {
       "id": "fonte-ajustavel",
       "icon": "type",
       "title": "Fonte ajustável (85% a 160%)",
-      "description": "Aumente ou diminua os textos de toda a interface em passos seguros, sem quebrar botões ou esconder informações."
+      "description": "Aumente os textos sem quebrar a tela."
     },
     {
       "id": "vlibras-hover",
       "icon": "hand",
-      "title": "VLibras integrado via Hover (Gov.br)",
-      "description": "Ao ativar a opção, basta passar o mouse sobre qualquer texto ou botão para enviar o conteúdo ao intérprete em Libras."
+      "title": "VLibras no hover (Gov.br)",
+      "description": "Passe o mouse para traduzir em Libras."
     },
     {
       "id": "destacar-mouse",
       "icon": "mouse-pointer",
       "title": "Destacar o mouse",
-      "description": "Um anel visual ampliado acompanha o ponteiro dentro da tela para guiar o olhar da turma sem atrapalhar os cliques."
+      "description": "Anel visual para guiar a turma na projeção."
     }
   ]
 }

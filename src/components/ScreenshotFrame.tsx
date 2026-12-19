@@ -67,7 +67,7 @@ export function ScreenshotFrame({
           >
             {frameContent}
             <span
-              className="pointer-events-none absolute right-3 bottom-3 inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-semibold opacity-95 transition-transform duration-200 group-hover:scale-105"
+              className="pointer-events-none absolute right-3 bottom-3 inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-semibold opacity-0 transition-opacity duration-200 group-hover:opacity-100 group-focus-visible:opacity-100"
               style={{
                 backgroundColor: 'var(--card)',
                 color: 'var(--text-primary)',

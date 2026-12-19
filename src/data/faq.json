@@ -2,46 +2,46 @@
   {
     "id": "internet",
     "question": "Preciso de internet durante a aula?",
-    "answer": "Não. Vídeos, imagens, senhas e cronômetros rodam offline no computador."
+    "answer": "Não. Vídeos, imagens, senhas e cronômetros rodam 100% offline."
   },
   {
     "id": "gratuito",
     "question": "O programa é gratuito mesmo?",
-    "answer": "Sim, gratuito e sem anúncios, criado no PIBID Matemática do IFRJ Campus Volta Redonda em parceria com a LiberaEdTech."
+    "answer": "Sim, gratuito e sem anúncios (PIBID Matemática • IFRJ e LiberaEdTech)."
   },
   {
     "id": "pc-simples",
     "question": "Funciona em computador escolar simples?",
-    "answer": "Sim. Ele foi pensado para baixo uso de memória e inclui modo sem mídia opcional."
+    "answer": "Sim. Baixo uso de memória e modo sem mídia opcional."
   },
   {
     "id": "disciplinas",
     "question": "Serve só para Matemática?",
-    "answer": "Não. Você pode usar em História, Ciências, Língua Portuguesa, revisões de prova ou feiras de ciências — basta trocar as senhas, imagens e regras."
+    "answer": "Não. Funciona em qualquer disciplina — basta trocar senhas e pistas."
   },
   {
     "id": "pen-drive",
     "question": "Como preparo em casa e levo para a escola?",
-    "answer": "Na Central de Personalização, exporte sua aula como perfil portável .zip, leve no pen drive e importe no computador da escola."
+    "answer": "Exporte um perfil .zip na Personalização e importe via pen drive."
   },
   {
     "id": "treinamento",
     "question": "Preciso de treinamento para começar?",
-    "answer": "Não. Todas as telas têm o botão ? com explicação imediata e um Tutorial Guiado com 9 módulos e 62 passos curtos."
+    "answer": "Não. Cada tela tem botão ? e 62 passos curtos no Tutorial."
   },
   {
     "id": "vlibras",
     "question": "Como funciona a tradução em VLibras?",
-    "answer": "Com a opção ativada em Acessibilidade, ao passar o mouse sobre qualquer texto ou botão o conteúdo é enviado ao intérprete VLibras (Gov.br)."
+    "answer": "Ative em Acessibilidade e passe o mouse sobre qualquer texto ou botão."
   },
   {
     "id": "suporte",
     "question": "Como enviar sugestões ou pedir ajuda?",
-    "answer": "Use o botão Sugerir recursos dentro do próprio aplicativo ou envie um e-mail para contato.gabrielmicael@gmail.com."
+    "answer": "Use Sugerir recursos no app ou escreva para contato.gabrielmicael@gmail.com."
   },
   {
     "id": "diferenca-sintelaula",
-    "question": "Qual é a diferença entre o Escape Room e o SintelAula?",
-    "answer": "O Escape Room é voltado para dinâmicas de jogos em equipe na sala de aula. Já o SintelAula organiza o dia a dia do professor (chamada, notas, boletins e agenda). Os dois são gratuitos e funcionam offline."
+    "question": "Qual a diferença entre Escape Room e SintelAula?",
+    "answer": "Escape Room conduz dinâmicas em equipe; SintelAula organiza chamadas, notas e agenda. Ambos são gratuitos e offline."
   }
 ]

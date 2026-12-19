@@ -1,101 +1,101 @@
 [
   {
     "id": "store-id",
-    "title": "Como encontrar pelo Store ID",
-    "summary": "O Store ID é o código único do aplicativo oficial na Microsoft Store do Windows.",
+    "title": "Store ID do Escape Room",
+    "summary": "Código oficial para achar o app na Microsoft Store.",
     "steps": [
-      "Clique no botão Copiar ID ao lado de 9NLQD4VZZWQ0.",
-      "Abra a Microsoft Store no seu computador com Windows.",
-      "Cole 9NLQD4VZZWQ0 na barra de busca ou use o botão Baixar grátis e confirme a instalação."
+      "Copie o código 9NLQD4VZZWQ0.",
+      "Abra a Microsoft Store no Windows.",
+      "Cole na busca e clique em Instalar."
     ],
-    "tip": "Se preferir, você também pode digitar Escape Room (Oficial) diretamente na pesquisa da loja."
+    "tip": "Você também pode buscar por Escape Room (Oficial)."
   },
   {
     "id": "sintelaula-store-id",
-    "title": "Como baixar o SintelAula na Microsoft Store",
-    "summary": "O código 9NZ3BKMGJK4L leva você direto à página oficial e gratuita do SintelAula no Windows.",
+    "title": "Store ID do SintelAula",
+    "summary": "Código oficial do SintelAula na Microsoft Store.",
     "steps": [
-      "Clique em Copiar ID ao lado de 9NZ3BKMGJK4L.",
-      "Abra a Microsoft Store no computador da escola ou de casa.",
-      "Cole 9NZ3BKMGJK4L na busca ou clique em Baixar SintelAula grátis para instalar."
+      "Copie o código 9NZ3BKMGJK4L.",
+      "Abra a Microsoft Store no Windows.",
+      "Cole na busca e instale gratuitamente."
     ],
-    "tip": "Depois de instalado, seus dados de turmas, chamadas e notas ficam protegidos localmente — sem precisar criar conta na nuvem."
+    "tip": "Todos os dados ficam salvos apenas no seu computador."
   },
   {
     "id": "modo-sem-midia",
-    "title": "Modo sem mídia opcional",
-    "summary": "Permite aplicar a dinâmica usando apenas senhas e cronômetros, sem vídeos nem imagens pesadas.",
+    "title": "Modo sem mídia",
+    "summary": "Roda apenas senhas e cronômetros, sem vídeos nem imagens.",
     "steps": [
-      "Abra Alterar arquivos de fontes no menu principal.",
-      "Ative a opção para não usar imagens e vídeos neste Escape Room.",
-      "Salve: o roteiro avança direto para o Painel de Senhas e a Segunda Chance."
+      "Abra Alterar arquivos de fontes.",
+      "Ative a opção sem imagens e vídeos.",
+      "Salve e inicie direto no Painel de Senhas."
     ],
-    "tip": "Excelente para computadores escolares com pouca memória ou aulas rápidas de revisão."
+    "tip": "Ideal para PCs com pouca memória."
   },
   {
     "id": "simulador-vivo",
     "title": "Simulador ao Vivo",
-    "summary": "Mostra passo a passo a ordem exata em que vídeos, imagens, senhas e telas finais vão aparecer na aula.",
+    "summary": "Mostra a ordem exata das etapas antes da aula.",
     "steps": [
-      "Abra Alterar arquivos de fontes no aplicativo.",
-      "Organize as etapas na ordem desejada usando os botões Subir e Descer.",
-      "Clique em Simular Fluxo para testar toda a sequência antes de os estudantes entrarem."
+      "Abra Alterar arquivos de fontes.",
+      "Reordene as etapas com Subir e Descer.",
+      "Clique em Simular Fluxo para testar."
     ],
-    "tip": "Usar o simulador por 1 minuto evita surpresas no meio da aula."
+    "tip": "Um teste rápido evita surpresas na sala."
   },
   {
     "id": "tour-tela-inicial",
-    "title": "Tela Inicial, Botão ? e Tutorial Guiado",
-    "summary": "Toda tela do programa oferece ajuda simples e direta em português.",
+    "title": "Tela Inicial e Tutorial",
+    "summary": "Ajuda simples e direta em todas as telas.",
     "steps": [
-      "Clique no ícone ? em qualquer tela para ler uma explicação curta daquele espaço.",
-      "Use o botão Tutorial na barra inferior para percorrer os 9 módulos e 62 passos curtos.",
-      "Escolha entre Tema Claro e Escuro conforme a luz da sua sala."
+      "Clique no ícone ? em qualquer tela.",
+      "Acesse Tutorial para os 62 passos curtos.",
+      "Alterne entre Tema Claro e Escuro."
     ],
-    "tip": "Você não precisa decorar nada: a ajuda está sempre visível quando você precisar."
+    "tip": "Você não precisa decorar nenhum comando."
   },
   {
     "id": "tour-painel-senhas",
-    "title": "Como conduzir o Painel de Senhas",
-    "summary": "Central em tela cheia para acompanhar tempo, tentativas e pistas de até 6 equipes ao mesmo tempo.",
+    "title": "Painel de Senhas",
+    "summary": "Acompanhe até 6 equipes em tela cheia.",
     "steps": [
-      "Use INICIAR, PAUSAR e REINICIAR no topo para controlar o cronômetro geral.",
-      "Cada equipe digita sua senha no próprio cartão; erros geram aviso imediato sem travar o jogo.",
-      "Se precisar, use Pausar, + Tempo ou Reverter dentro do cartão da equipe."
+      "Use INICIAR, PAUSAR e REINICIAR no topo.",
+      "Cada equipe digita sua senha no próprio cartão.",
+      "Use Pausar, + Tempo ou Reverter se precisar."
     ],
-    "tip": "Experimente o mini simulador logo abaixo da aba para sentir como funciona na prática."
+    "tip": "Teste no mini simulador logo abaixo."
   },
   {
     "id": "tour-configuracoes",
-    "title": "Configurações da Partida",
-    "summary": "Deixe as regras no tamanho exato da sua turma e do tempo de aula disponível.",
+    "title": "Configurações",
+    "summary": "Ajuste regras, tempos e penalidades da partida.",
     "steps": [
-      "Escolha quantas equipes vão participar (de 1 a 6) e defina as senhas.",
-      "Ajuste a meta de acertos, o tempo principal e se haverá Segunda Chance.",
-      "Salve as alterações — tudo fica guardado no seu computador, sem precisar de conta."
+      "Defina de 1 a 6 equipes e senhas.",
+      "Escolha tempos e Segunda Chance.",
+      "Salve — tudo fica no seu computador."
     ],
-    "tip": "O botão Restaurar Padrão volta rapidamente para a configuração original se você quiser recomeçar."
+    "tip": "Use Restaurar Padrão para recomeçar rápido."
   },
   {
     "id": "tour-personalizacao",
-    "title": "Central de Personalização e Pen Drive",
-    "summary": "Adapte a aparência e os textos do Escape Room com a identidade da sua escola.",
+    "title": "Personalização e Pen Drive",
+    "summary": "Deixe o jogo com a identidade da sua escola.",
     "steps": [
-      "Troque logomarcas, título, subtítulo, nome da escola e mensagens de Início e Vitória.",
-      "Acompanhe cada mudança na Pré-visualização ao Vivo ao lado.",
-      "Exporte um perfil .zip para levar no pen drive e importar em outro computador da escola."
+      "Troque logos, textos, cores e mensagens.",
+      "Confira na Pré-visualização ao Vivo.",
+      "Exporte um .zip para levar no pen drive."
     ],
-    "tip": "Isso ajuda quem prepara a atividade em casa e aplica na sala sem internet."
+    "tip": "Prepare em casa e aplique sem internet."
   },
   {
     "id": "tour-acessibilidade",
     "title": "Acessibilidade e VLibras",
-    "summary": "Ajustes rápidos para tornar a aula confortável e inclusiva para estudantes e professores.",
+    "summary": "Mais conforto e inclusão para toda a turma.",
     "steps": [
-      "Ative Alto contraste para reforçar contornos e legibilidade.",
-      "Regule o tamanho da fonte entre 85% e 160% com os botões + e -.",
-      "Ligue o Destacar o mouse ou a Tradução em VLibras (Hover) quando desejar."
+      "Ative Alto contraste (WCAG AAA).",
+      "Ajuste a fonte entre 85% e 160%.",
+      "Ligue Destacar o mouse ou VLibras (Hover)."
     ],
-    "tip": "Você pode testar o Alto contraste, a fonte e o destaque do mouse aqui mesmo no site."
+    "tip": "Teste os recursos aqui mesmo no site."
   }
 ]

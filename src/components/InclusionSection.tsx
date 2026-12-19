@@ -26,22 +26,16 @@ export function InclusionSection({ items, onOpenAccessibility }: InclusionSectio
       className="section-spacing below-fold-section"
       style={{ borderTop: 'var(--border-width) solid var(--border)' }}
     >
-      <div className="site-container flex flex-col gap-8">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div className="flex flex-col gap-2">
-            <span className="badge-soft w-fit">Acessibilidade</span>
-            <h2>Educação inclusiva na prática</h2>
-            <p className="text-muted m-0">
-              Recursos reais integrados ao programa para acolher todos os estudantes e docentes.
-            </p>
-          </div>
-          <button type="button" onClick={onOpenAccessibility} className="btn-primary">
+      <div className="site-container flex flex-col gap-10">
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <h2>Acessibilidade integrada</h2>
+          <button type="button" onClick={onOpenAccessibility} className="btn-secondary">
             <Accessibility size={18} aria-hidden="true" />
-            Testar acessibilidade neste site agora
+            Testar neste site
           </button>
         </div>
 
-        <div className="grid gap-5 md:grid-cols-2">
+        <div className="grid gap-6 md:grid-cols-2">
           {items.map((item) => (
             <article
               key={item.id}
@@ -56,7 +50,7 @@ export function InclusionSection({ items, onOpenAccessibility }: InclusionSectio
               >
                 <InclusionIcon name={item.icon} />
               </span>
-              <div className="flex flex-col gap-1.5">
+              <div className="flex flex-col gap-1">
                 <h3>{item.title}</h3>
                 <p className="text-small text-muted m-0">{item.description}</p>
               </div>

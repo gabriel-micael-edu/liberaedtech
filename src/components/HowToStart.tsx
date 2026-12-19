@@ -10,23 +10,17 @@ export function HowToStart({ steps }: HowToStartProps) {
       className="section-spacing"
       style={{ borderTop: 'var(--border-width) solid var(--border)' }}
     >
-      <div className="site-container flex flex-col gap-8">
-        <div className="flex flex-col gap-2">
-          <span className="badge-soft w-fit">Passo a passo</span>
-          <h2>Pronto para sua próxima aula</h2>
-          <p className="text-muted m-0">
-            Quatro passos simples para sair do download e aplicar com a turma.
-          </p>
-        </div>
+      <div className="site-container flex flex-col gap-10">
+        <h2>Como começar</h2>
 
-        <ol className="m-0 grid list-none gap-5 p-0 sm:grid-cols-2 lg:grid-cols-4">
+        <ol className="m-0 grid list-none gap-6 p-0 sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((step) => (
             <li
               key={step.number}
               className="surface-card interactive-lift flex flex-col gap-3 p-6"
             >
               <span
-                className="flex h-10 w-10 items-center justify-center rounded-xl font-extrabold"
+                className="flex h-9 w-9 items-center justify-center rounded-xl font-extrabold"
                 style={{
                   backgroundColor: 'var(--accent)',
                   color: 'var(--accent-contrast)',

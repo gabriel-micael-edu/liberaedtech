@@ -111,13 +111,12 @@ export function MiniPanelSimulator({ team, onAnnounce }: MiniPanelSimulatorProps
   const canRevert = addedExtraSeconds > 0 || lastPenaltySeconds !== null;
 
   return (
-    <div className="surface-soft p-5 sm:p-6">
-      <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <p className="text-caption text-muted m-0 font-semibold">Teste rápido sem baixar</p>
-          <h3 className="m-0">Experimente um cartão do Painel de Senhas</h3>
-        </div>
-        <span className="badge-soft">Senha de teste: {team.defaultPassword}</span>
+    <div className="surface-soft p-5 sm:p-7">
+      <div className="mb-5 flex flex-wrap items-baseline justify-between gap-2">
+        <h3 className="m-0">Teste um cartão agora</h3>
+        <span className="text-small text-muted">
+          Senha de teste: <strong style={{ color: 'var(--text-primary)' }}>{team.defaultPassword}</strong>
+        </span>
       </div>
 
       <div

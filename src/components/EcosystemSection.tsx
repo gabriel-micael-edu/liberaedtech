@@ -5,7 +5,6 @@ import {
   Download,
   FileText,
   HelpCircle,
-  ShieldCheck,
 } from 'lucide-react';
 import type { EcosystemItem, HelpTipId } from '../types/content';
 import { useCopyFeedback } from '../lib/useCopyFeedback';
@@ -69,29 +68,16 @@ function SintelAulaShowcase({
 
   return (
     <div className="flex flex-col gap-8">
-      <div className="flex flex-col gap-3">
-        <span className="badge-soft w-fit">{item.badge}</span>
+      <div className="flex flex-col gap-2.5">
         <h2 id={`${item.id}-heading`}>
           {item.name} — {item.headline}
         </h2>
-        <p className="text-muted m-0">{item.description}</p>
-
-        <div className="flex flex-wrap gap-2.5 pt-1" aria-label="Compromissos de privacidade e uso">
-          {item.highlights.map((highlight) => (
-            <span
-              key={highlight}
-              className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold"
-              style={{
-                backgroundColor: 'var(--surface-soft)',
-                color: 'var(--text-primary)',
-                border: 'var(--border-width) solid var(--border)',
-              }}
-            >
-              <ShieldCheck size={14} className="text-accent shrink-0" aria-hidden="true" />
-              {highlight}
-            </span>
-          ))}
-        </div>
+        <p className="text-muted m-0">
+          {item.description}{' '}
+          <span className="text-small" style={{ color: 'var(--accent)' }}>
+            {item.highlights.join(' · ')}
+          </span>
+        </p>
       </div>
 
       <div
@@ -116,12 +102,9 @@ function SintelAulaShowcase({
               tabIndex={selected ? 0 : -1}
               onClick={() => setActiveIndex(index)}
               onKeyDown={(event) => handleKeyDown(event, index)}
-              className="shrink-0 cursor-pointer rounded-xl px-4 py-2.5 font-semibold whitespace-nowrap transition-opacity duration-150"
+              className="tab-chip shrink-0 cursor-pointer rounded-xl px-4 py-2.5 font-semibold whitespace-nowrap transition-opacity duration-150"
               style={{
                 scrollSnapAlign: 'start',
-                backgroundColor: selected ? 'var(--accent)' : 'var(--surface-soft)',
-                color: selected ? 'var(--accent-contrast)' : 'var(--text-primary)',
-                border: 'var(--border-width) solid var(--border)',
                 fontSize: 'calc(0.9rem * var(--font-scale))',
               }}
             >
@@ -142,7 +125,6 @@ function SintelAulaShowcase({
           <ScreenshotFrame
             src={activeTab.imageFile}
             alt={activeTab.imageAlt}
-            caption={`${item.name} • ${activeTab.label} — clique na imagem para ampliar.`}
             fallbackTitle={`${item.name} — ${activeTab.label}`}
             onOpenLightbox={() =>
               onOpenLightbox(
@@ -155,8 +137,7 @@ function SintelAulaShowcase({
         </div>
 
         <div className="flex min-w-0 flex-col gap-5 lg:col-span-5">
-          <div className="flex flex-col gap-2">
-            <p className="text-caption text-accent m-0 font-semibold">{item.subtitle}</p>
+          <div className="flex flex-col gap-1.5">
             <h3>{activeTab.title}</h3>
             <p className="text-small text-muted m-0">{activeTab.description}</p>
           </div>
@@ -169,7 +150,7 @@ function SintelAulaShowcase({
               className="btn-primary"
             >
               <Download size={17} aria-hidden="true" />
-              Baixar SintelAula grátis
+              Baixar SintelAula
             </a>
             <a
               href={item.privacyPolicyUrl}
@@ -178,17 +159,13 @@ function SintelAulaShowcase({
               className="btn-secondary"
             >
               <FileText size={16} aria-hidden="true" />
-              Política de Privacidade
+              Privacidade
             </a>
           </div>
 
-          <div
-            className="flex flex-wrap items-center gap-2 pt-3"
-            style={{ borderTop: 'var(--border-width) solid var(--border)' }}
-          >
+          <div className="flex flex-wrap items-center gap-2">
             <span className="text-small text-muted">
-              Store ID:{' '}
-              <strong style={{ color: 'var(--text-primary)' }}>{item.storeId}</strong>
+              ID: <strong style={{ color: 'var(--text-primary)' }}>{item.storeId}</strong>
             </span>
             <button
               type="button"
@@ -210,7 +187,7 @@ function SintelAulaShowcase({
               ) : (
                 <>
                   <Copy size={14} aria-hidden="true" />
-                  Copiar ID
+                  Copiar
                 </>
               )}
             </button>

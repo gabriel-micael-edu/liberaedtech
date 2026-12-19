@@ -72,20 +72,11 @@ export function Header({
             height={32}
             className="h-8 w-8 shrink-0 rounded-lg"
           />
-          <span className="flex items-center gap-2">
-            <span className="font-extrabold tracking-tight" style={{ fontSize: 'calc(1rem * min(var(--font-scale), 1.25))' }}>
-              LiberaEdTech
-            </span>
-            <span
-              className="hidden rounded-full px-2 py-0.5 text-xs font-semibold sm:inline-flex"
-              style={{
-                backgroundColor: 'var(--badge-bg)',
-                color: 'var(--badge-text)',
-                border: 'var(--border-width) solid var(--border)',
-              }}
-            >
-              Escape Room 3.0
-            </span>
+          <span
+            className="font-extrabold tracking-tight"
+            style={{ fontSize: 'calc(1rem * min(var(--font-scale), 1.25))' }}
+          >
+            LiberaEdTech
           </span>
         </a>
 

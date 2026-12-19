@@ -68,9 +68,9 @@ export function Hero({
             </a>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2.5 pt-1">
+          <div className="flex flex-wrap items-center gap-2 pt-1">
             <span className="text-small text-muted">
-              Store ID: <strong style={{ color: 'var(--text-primary)' }}>{content.storeId}</strong>
+              ID: <strong style={{ color: 'var(--text-primary)' }}>{content.storeId}</strong>
             </span>
             <button
               type="button"
@@ -88,7 +88,7 @@ export function Hero({
               ) : (
                 <>
                   <Copy size={14} aria-hidden="true" />
-                  Copiar ID
+                  Copiar
                 </>
               )}
             </button>
@@ -104,13 +104,11 @@ export function Hero({
         </div>
 
         <div className="flex flex-col gap-3 lg:col-span-6">
-          <div className="flex items-center justify-end gap-2">
-            <span className="text-caption text-muted">Prévia da tela inicial:</span>
+          <div className="flex items-center justify-end">
             <div
               className="inline-flex rounded-xl p-1"
               style={{
                 backgroundColor: 'var(--surface-soft)',
-                border: 'var(--border-width) solid var(--border)',
               }}
               role="group"
               aria-label="Alternar prévia entre tema claro e escuro"
@@ -157,21 +155,16 @@ export function Hero({
         </div>
       </div>
 
-      <div
-        className="mt-10 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 rounded-2xl px-5 py-3.5 text-center"
-        style={{
-          backgroundColor: 'var(--surface-soft)',
-          border: 'var(--border-width) solid var(--border)',
-        }}
-      >
-        <p className="text-small text-muted m-0 max-w-none font-medium">
-          {content.institutionalLine}
-        </p>
+      <div className="mt-12 flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-center">
+        <p className="text-small text-muted m-0 max-w-none">{content.institutionalLine}</p>
+        <span className="text-muted hidden sm:inline" aria-hidden="true">
+          ·
+        </span>
         <a
           href="#sintelaula"
           className="text-small text-accent inline-flex items-center gap-1 font-semibold no-underline hover:underline"
         >
-          Conheça também o SintelAula
+          Conheça o SintelAula
           <ArrowRight size={14} aria-hidden="true" />
         </a>
       </div>
