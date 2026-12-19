@@ -11,6 +11,17 @@
     "tip": "Se preferir, você também pode digitar Escape Room (Oficial) diretamente na pesquisa da loja."
   },
   {
+    "id": "sintelaula-store-id",
+    "title": "Como baixar o SintelAula na Microsoft Store",
+    "summary": "O código 9NZ3BKMGJK4L leva você direto à página oficial e gratuita do SintelAula no Windows.",
+    "steps": [
+      "Clique em Copiar ID ao lado de 9NZ3BKMGJK4L.",
+      "Abra a Microsoft Store no computador da escola ou de casa.",
+      "Cole 9NZ3BKMGJK4L na busca ou clique em Baixar SintelAula grátis para instalar."
+    ],
+    "tip": "Depois de instalado, seus dados de turmas, chamadas e notas ficam protegidos localmente — sem precisar criar conta na nuvem."
+  },
+  {
     "id": "modo-sem-midia",
     "title": "Modo sem mídia opcional",
     "summary": "Permite aplicar a dinâmica usando apenas senhas e cronômetros, sem vídeos nem imagens pesadas.",

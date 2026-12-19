@@ -1,25 +1,22 @@
-import { useState } from 'react';
 import { ArrowUp, Check, Copy, Mail } from 'lucide-react';
-import type { EscapeRoomContent } from '../types/content';
-import { copyToClipboard } from '../lib/clipboard';
+import type { EcosystemItem, EscapeRoomContent } from '../types/content';
+import { useCopyFeedback } from '../lib/useCopyFeedback';
 
 interface FooterProps {
   readonly content: EscapeRoomContent;
+  readonly ecosystemItems: readonly EcosystemItem[];
   readonly onAnnounce: (message: string) => void;
 }
 
-export function Footer({ content, onAnnounce }: FooterProps) {
-  const [copiedEmail, setCopiedEmail] = useState(false);
+export function Footer({ content, ecosystemItems, onAnnounce }: FooterProps) {
+  const { copied: copiedEmail, copy: copyEmail } = useCopyFeedback(onAnnounce);
 
   const handleCopyEmail = async (): Promise<void> => {
-    const ok = await copyToClipboard(content.contactEmail);
-    if (ok) {
-      setCopiedEmail(true);
-      onAnnounce('E-mail de contato copiado.');
-      window.setTimeout(() => setCopiedEmail(false), 2500);
-    } else {
-      onAnnounce(`Não foi possível copiar automaticamente. E-mail: ${content.contactEmail}`);
-    }
+    await copyEmail(
+      content.contactEmail,
+      'E-mail de contato copiado.',
+      `Não foi possível copiar automaticamente. E-mail: ${content.contactEmail}`,
+    );
   };
 
   return (
@@ -90,8 +87,19 @@ export function Footer({ content, onAnnounce }: FooterProps) {
               rel="noopener noreferrer"
               className="text-small text-muted font-semibold no-underline hover:underline"
             >
-              Microsoft Store ({content.storeId})
+              Escape Room ({content.storeId})
             </a>
+            {ecosystemItems.map((item) => (
+              <a
+                key={item.id}
+                href={item.storeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-small text-muted font-semibold no-underline hover:underline"
+              >
+                {item.name} ({item.storeId})
+              </a>
+            ))}
             <a
               href={content.githubUrl}
               target="_blank"
@@ -106,8 +114,19 @@ export function Footer({ content, onAnnounce }: FooterProps) {
               rel="noopener noreferrer"
               className="text-small text-muted font-semibold no-underline hover:underline"
             >
-              Política de Privacidade
+              Privacidade — Escape Room
             </a>
+            {ecosystemItems.map((item) => (
+              <a
+                key={`${item.id}-privacy`}
+                href={item.privacyPolicyUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-small text-muted font-semibold no-underline hover:underline"
+              >
+                Privacidade — {item.name}
+              </a>
+            ))}
           </div>
 
           <a href="#topo" className="btn-icon-chip no-underline">

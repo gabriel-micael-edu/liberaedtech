@@ -5,7 +5,6 @@ import faqRaw from './data/faq.json' with { type: 'json' };
 import helpTipsRaw from './data/helpTips.json' with { type: 'json' };
 import { AccessibilityBar } from './components/AccessibilityBar';
 import { CursorRing } from './components/CursorRing';
-import { EcosystemSection } from './components/EcosystemSection';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { HelpTooltipModal } from './components/HelpTooltipModal';
@@ -30,6 +29,7 @@ import type { AccessibilityPreferences } from './types/preferences';
 
 const InteractiveTour = lazy(() => import('./components/InteractiveTour'));
 const FaqSection = lazy(() => import('./components/FaqSection'));
+const EcosystemSection = lazy(() => import('./components/EcosystemSection'));
 const LightboxModal = lazy(() => import('./components/LightboxModal'));
 
 if (!isEscapeRoomContent(escapeRoomRaw)) {
@@ -173,10 +173,21 @@ export function App() {
           <FaqSection items={faqItems} />
         </Suspense>
 
-        <EcosystemSection items={ecosystemItems} />
+        <Suspense fallback={<SectionSkeleton label="Carregando SintelAula..." />}>
+          <EcosystemSection
+            items={ecosystemItems}
+            onOpenHelp={handleOpenHelp}
+            onOpenLightbox={handleOpenLightbox}
+            onAnnounce={announce}
+          />
+        </Suspense>
       </main>
 
-      <Footer content={content} onAnnounce={announce} />
+      <Footer
+        content={content}
+        ecosystemItems={ecosystemItems}
+        onAnnounce={announce}
+      />
 
       <HelpTooltipModal tip={activeHelpTip} onClose={closeModal} />
 

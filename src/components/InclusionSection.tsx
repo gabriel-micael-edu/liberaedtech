@@ -23,7 +23,7 @@ export function InclusionSection({ items, onOpenAccessibility }: InclusionSectio
   return (
     <section
       id="acessibilidade"
-      className="section-spacing"
+      className="section-spacing below-fold-section"
       style={{ borderTop: 'var(--border-width) solid var(--border)' }}
     >
       <div className="site-container flex flex-col gap-8">

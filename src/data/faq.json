@@ -38,5 +38,10 @@
     "id": "suporte",
     "question": "Como enviar sugestões ou pedir ajuda?",
     "answer": "Use o botão Sugerir recursos dentro do próprio aplicativo ou envie um e-mail para contato.gabrielmicael@gmail.com."
+  },
+  {
+    "id": "diferenca-sintelaula",
+    "question": "Qual é a diferença entre o Escape Room e o SintelAula?",
+    "answer": "O Escape Room é voltado para dinâmicas de jogos em equipe na sala de aula. Já o SintelAula organiza o dia a dia do professor (chamada, notas, boletins e agenda). Os dois são gratuitos e funcionam offline."
   }
 ]

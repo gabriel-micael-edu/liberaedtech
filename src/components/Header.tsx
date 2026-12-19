@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Accessibility, Download, Menu, Moon, Sun, X } from 'lucide-react';
 import type { ThemeMode } from '../types/preferences';
 
@@ -10,8 +10,8 @@ interface HeaderProps {
 }
 
 const NAV_LINKS: readonly { readonly href: string; readonly label: string }[] = [
-  { href: '#novidades', label: 'Novidades' },
-  { href: '#como-funciona', label: 'Como funciona' },
+  { href: '#como-funciona', label: 'Escape Room' },
+  { href: '#sintelaula', label: 'SintelAula' },
   { href: '#acessibilidade', label: 'Acessibilidade' },
   { href: '#duvidas', label: 'Dúvidas' },
 ];
@@ -23,6 +23,28 @@ export function Header({
   onOpenAccessibility,
 }: HeaderProps) {
   const [menuOpen, setMenuOpen] = useState(false);
+
+  useEffect(() => {
+    if (!menuOpen) {
+      return;
+    }
+    const handleKeyDown = (event: KeyboardEvent): void => {
+      if (event.key === 'Escape') {
+        setMenuOpen(false);
+      }
+    };
+    const handleResize = (): void => {
+      if (window.innerWidth >= 640) {
+        setMenuOpen(false);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    window.addEventListener('resize', handleResize);
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+      window.removeEventListener('resize', handleResize);
+    };
+  }, [menuOpen]);
 
   const handleCloseMenu = (): void => {
     setMenuOpen(false);

@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
-import { ArrowDown, Check, Copy, Download, HelpCircle, Moon, Sun } from 'lucide-react';
+import { ArrowDown, ArrowRight, Check, Copy, Download, HelpCircle, Moon, Sun } from 'lucide-react';
 import type { EscapeRoomContent, HelpTipId } from '../types/content';
 import type { ThemeMode } from '../types/preferences';
-import { copyToClipboard } from '../lib/clipboard';
+import { useCopyFeedback } from '../lib/useCopyFeedback';
 import { ScreenshotFrame } from './ScreenshotFrame';
 
 interface HeroProps {
@@ -21,7 +21,7 @@ export function Hero({
   onAnnounce,
 }: HeroProps) {
   const [previewTheme, setPreviewTheme] = useState<ThemeMode>(theme);
-  const [copiedId, setCopiedId] = useState(false);
+  const { copied: copiedId, copy: copyStoreId } = useCopyFeedback(onAnnounce);
 
   useEffect(() => {
     setPreviewTheme(theme);
@@ -33,14 +33,11 @@ export function Hero({
     previewTheme === 'dark' ? content.hero.darkImageAlt : content.hero.lightImageAlt;
 
   const handleCopyStoreId = async (): Promise<void> => {
-    const ok = await copyToClipboard(content.storeId);
-    if (ok) {
-      setCopiedId(true);
-      onAnnounce(`Store ID ${content.storeId} copiado.`);
-      window.setTimeout(() => setCopiedId(false), 2500);
-    } else {
-      onAnnounce('Não foi possível copiar automaticamente. Selecione o código 9NLQD4VZZWQ0.');
-    }
+    await copyStoreId(
+      content.storeId,
+      `Store ID ${content.storeId} copiado.`,
+      `Não foi possível copiar automaticamente. Selecione o código ${content.storeId}.`,
+    );
   };
 
   return (
@@ -161,15 +158,22 @@ export function Hero({
       </div>
 
       <div
-        className="mt-10 rounded-2xl px-5 py-3.5 text-center"
+        className="mt-10 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 rounded-2xl px-5 py-3.5 text-center"
         style={{
           backgroundColor: 'var(--surface-soft)',
           border: 'var(--border-width) solid var(--border)',
         }}
       >
-        <p className="text-small text-muted mx-auto m-0 max-w-none font-medium">
+        <p className="text-small text-muted m-0 max-w-none font-medium">
           {content.institutionalLine}
         </p>
+        <a
+          href="#sintelaula"
+          className="text-small text-accent inline-flex items-center gap-1 font-semibold no-underline hover:underline"
+        >
+          Conheça também o SintelAula
+          <ArrowRight size={14} aria-hidden="true" />
+        </a>
       </div>
     </section>
   );

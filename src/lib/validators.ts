@@ -16,6 +16,7 @@ import type {
   HelpTipItem,
   InclusionIconName,
   InclusionItem,
+  SintelAulaTabItem,
   StepItem,
   TeamPreviewConfig,
   TourTabItem,
@@ -35,6 +36,7 @@ function isStringArray(value: unknown): value is readonly string[] {
 
 const HELP_TIP_IDS: ReadonlySet<string> = new Set<HelpTipId>([
   'store-id',
+  'sintelaula-store-id',
   'modo-sem-midia',
   'simulador-vivo',
   'tour-tela-inicial',
@@ -143,15 +145,33 @@ export function isFaqList(value: unknown): value is readonly FaqItem[] {
   return Array.isArray(value) && value.every(isFaqItem);
 }
 
+function isSintelAulaTabItem(value: unknown): value is SintelAulaTabItem {
+  return (
+    isRecord(value) &&
+    isNonEmptyString(value['id']) &&
+    isNonEmptyString(value['label']) &&
+    isNonEmptyString(value['title']) &&
+    isNonEmptyString(value['description']) &&
+    isNonEmptyString(value['imageFile']) &&
+    isNonEmptyString(value['imageAlt'])
+  );
+}
+
 function isEcosystemItem(value: unknown): value is EcosystemItem {
   return (
     isRecord(value) &&
     isNonEmptyString(value['id']) &&
     isNonEmptyString(value['name']) &&
     isNonEmptyString(value['subtitle']) &&
+    isNonEmptyString(value['badge']) &&
+    isNonEmptyString(value['headline']) &&
     isNonEmptyString(value['description']) &&
+    isNonEmptyString(value['storeId']) &&
     isNonEmptyString(value['storeUrl']) &&
-    isNonEmptyString(value['privacyPolicyUrl'])
+    isNonEmptyString(value['privacyPolicyUrl']) &&
+    isStringArray(value['highlights']) &&
+    Array.isArray(value['tabs']) &&
+    value['tabs'].every(isSintelAulaTabItem)
   );
 }
 

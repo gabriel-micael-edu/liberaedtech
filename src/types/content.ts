@@ -1,5 +1,6 @@
 export type HelpTipId =
   | 'store-id'
+  | 'sintelaula-store-id'
   | 'modo-sem-midia'
   | 'simulador-vivo'
   | 'tour-tela-inicial'
@@ -54,13 +55,27 @@ export interface FaqItem {
   readonly answer: string;
 }
 
+export interface SintelAulaTabItem {
+  readonly id: string;
+  readonly label: string;
+  readonly title: string;
+  readonly description: string;
+  readonly imageFile: string;
+  readonly imageAlt: string;
+}
+
 export interface EcosystemItem {
   readonly id: string;
   readonly name: string;
   readonly subtitle: string;
+  readonly badge: string;
+  readonly headline: string;
   readonly description: string;
+  readonly storeId: string;
   readonly storeUrl: string;
   readonly privacyPolicyUrl: string;
+  readonly highlights: readonly string[];
+  readonly tabs: readonly SintelAulaTabItem[];
 }
 
 export interface StepItem {

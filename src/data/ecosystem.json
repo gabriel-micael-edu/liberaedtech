@@ -3,8 +3,50 @@
     "id": "sintelaula",
     "name": "SintelAula",
     "subtitle": "Gestão Escolar & Lousa Digital",
-    "description": "Sistema de gestão escolar offline da LiberaEdTech com foco em privacidade local dos dados de professores, estudantes e turmas.",
+    "badge": "Gestão Escolar • Gratuito & Offline",
+    "headline": "Organize turmas, chamadas e notas sem depender da internet",
+    "description": "Criado pela LiberaEdTech para simplificar a rotina diária do professor. Todos os registros ficam guardados apenas no seu computador, com proteção local e total respeito à privacidade escolar.",
+    "storeId": "9NZ3BKMGJK4L",
     "storeUrl": "https://apps.microsoft.com/detail/9NZ3BKMGJK4L",
-    "privacyPolicyUrl": "/Politica%20de%20Privacidade.pdf"
+    "privacyPolicyUrl": "/Politica%20de%20Privacidade.pdf",
+    "highlights": [
+      "Tudo salvo no seu computador (sem nuvem)",
+      "Em conformidade com a LGPD",
+      "Gratuito, sem anúncios e sem cadastro"
+    ],
+    "tabs": [
+      {
+        "id": "painel-professor",
+        "label": "Painel do Professor",
+        "title": "Seu dia escolar organizado em um só lugar",
+        "description": "Veja rapidamente suas turmas, aulas de hoje, agenda, alertas de desempenho e atalhos para lançar frequência, notas ou abrir o plano de aula.",
+        "imageFile": "/screenshots/sintelaula-inicio.webp",
+        "imageAlt": "Tela inicial do SintelAula exibindo turmas, aulas de hoje, agenda do dia, ações rápidas e alertas de desempenho"
+      },
+      {
+        "id": "frequencia",
+        "label": "Frequência",
+        "title": "Chamada rápida com histórico e percentual de presença",
+        "description": "Marque presentes e ausentes com um toque, registre o motivo da falta, acompanhe o histórico de chamadas anteriores e emita relatórios.",
+        "imageFile": "/screenshots/sintelaula-frequencia.webp",
+        "imageAlt": "Painel de Controle de Frequência do SintelAula com total de alunos, presença, ausências e histórico de chamadas"
+      },
+      {
+        "id": "avaliacoes-notas",
+        "label": "Avaliações & Notas",
+        "title": "Notas por bimestre e boletim pronto em PDF",
+        "description": "Cadastre provas, atividades e trabalhos com peso e período, lance as notas de cada turma e acompanhe o boletim consolidado sem planilhas confusas.",
+        "imageFile": "/screenshots/sintelaula-notas.webp",
+        "imageAlt": "Tela de Avaliações e Notas do SintelAula com atividades por bimestre, pesos, status e botões de lançar notas"
+      },
+      {
+        "id": "assistente-offline",
+        "label": "Assistente Offline",
+        "title": "Assistente do Professor com IA local e Modo Escuro",
+        "description": "Conte com um assistente integrado que funciona direto no computador para apoiar o preenchimento de dados, além de tema escuro confortável e ferramentas úteis do dia a dia.",
+        "imageFile": "/screenshots/sintelaula-ia-local.webp",
+        "imageAlt": "SintelAula em modo escuro exibindo o Assistente do Professor com IA local integrada"
+      }
+    ]
   }
 ]
