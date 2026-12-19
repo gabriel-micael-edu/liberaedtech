@@ -1,0 +1,18 @@
+{
+  "name": "Escape Room (Oficial) 3.0 — LiberaEdTech",
+  "short_name": "Escape Room 3.0",
+  "description": "Ferramenta gratuita e offline para professores transformarem suas aulas em um Escape Room pedagógico.",
+  "start_url": "/",
+  "display": "standalone",
+  "lang": "pt-BR",
+  "background_color": "#06130E",
+  "theme_color": "#047857",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "store-id",
+    "title": "Como encontrar pelo Store ID",
+    "summary": "O Store ID é o código único do aplicativo oficial na Microsoft Store do Windows.",
+    "steps": [
+      "Clique no botão Copiar ID ao lado de 9NLQD4VZZWQ0.",
+      "Abra a Microsoft Store no seu computador com Windows.",
+      "Cole 9NLQD4VZZWQ0 na barra de busca ou use o botão Baixar grátis e confirme a instalação."
+    ],
+    "tip": "Se preferir, você também pode digitar Escape Room (Oficial) diretamente na pesquisa da loja."
+  },
+  {
+    "id": "modo-sem-midia",
+    "title": "Modo sem mídia opcional",
+    "summary": "Permite aplicar a dinâmica usando apenas senhas e cronômetros, sem vídeos nem imagens pesadas.",
+    "steps": [
+      "Abra Alterar arquivos de fontes no menu principal.",
+      "Ative a opção para não usar imagens e vídeos neste Escape Room.",
+      "Salve: o roteiro avança direto para o Painel de Senhas e a Segunda Chance."
+    ],
+    "tip": "Excelente para computadores escolares com pouca memória ou aulas rápidas de revisão."
+  },
+  {
+    "id": "simulador-vivo",
+    "title": "Simulador ao Vivo",
+    "summary": "Mostra passo a passo a ordem exata em que vídeos, imagens, senhas e telas finais vão aparecer na aula.",
+    "steps": [
+      "Abra Alterar arquivos de fontes no aplicativo.",
+      "Organize as etapas na ordem desejada usando os botões Subir e Descer.",
+      "Clique em Simular Fluxo para testar toda a sequência antes de os estudantes entrarem."
+    ],
+    "tip": "Usar o simulador por 1 minuto evita surpresas no meio da aula."
+  },
+  {
+    "id": "tour-tela-inicial",
+    "title": "Tela Inicial, Botão ? e Tutorial Guiado",
+    "summary": "Toda tela do programa oferece ajuda simples e direta em português.",
+    "steps": [
+      "Clique no ícone ? em qualquer tela para ler uma explicação curta daquele espaço.",
+      "Use o botão Tutorial na barra inferior para percorrer os 9 módulos e 62 passos curtos.",
+      "Escolha entre Tema Claro e Escuro conforme a luz da sua sala."
+    ],
+    "tip": "Você não precisa decorar nada: a ajuda está sempre visível quando você precisar."
+  },
+  {
+    "id": "tour-painel-senhas",
+    "title": "Como conduzir o Painel de Senhas",
+    "summary": "Central em tela cheia para acompanhar tempo, tentativas e pistas de até 6 equipes ao mesmo tempo.",
+    "steps": [
+      "Use INICIAR, PAUSAR e REINICIAR no topo para controlar o cronômetro geral.",
+      "Cada equipe digita sua senha no próprio cartão; erros geram aviso imediato sem travar o jogo.",
+      "Se precisar, use Pausar, + Tempo ou Reverter dentro do cartão da equipe."
+    ],
+    "tip": "Experimente o mini simulador logo abaixo da aba para sentir como funciona na prática."
+  },
+  {
+    "id": "tour-configuracoes",
+    "title": "Configurações da Partida",
+    "summary": "Deixe as regras no tamanho exato da sua turma e do tempo de aula disponível.",
+    "steps": [
+      "Escolha quantas equipes vão participar (de 1 a 6) e defina as senhas.",
+      "Ajuste a meta de acertos, o tempo principal e se haverá Segunda Chance.",
+      "Salve as alterações — tudo fica guardado no seu computador, sem precisar de conta."
+    ],
+    "tip": "O botão Restaurar Padrão volta rapidamente para a configuração original se você quiser recomeçar."
+  },
+  {
+    "id": "tour-personalizacao",
+    "title": "Central de Personalização e Pen Drive",
+    "summary": "Adapte a aparência e os textos do Escape Room com a identidade da sua escola.",
+    "steps": [
+      "Troque logomarcas, título, subtítulo, nome da escola e mensagens de Início e Vitória.",
+      "Acompanhe cada mudança na Pré-visualização ao Vivo ao lado.",
+      "Exporte um perfil .zip para levar no pen drive e importar em outro computador da escola."
+    ],
+    "tip": "Isso ajuda quem prepara a atividade em casa e aplica na sala sem internet."
+  },
+  {
+    "id": "tour-acessibilidade",
+    "title": "Acessibilidade e VLibras",
+    "summary": "Ajustes rápidos para tornar a aula confortável e inclusiva para estudantes e professores.",
+    "steps": [
+      "Ative Alto contraste para reforçar contornos e legibilidade.",
+      "Regule o tamanho da fonte entre 85% e 160% com os botões + e -.",
+      "Ligue o Destacar o mouse ou a Tradução em VLibras (Hover) quando desejar."
+    ],
+    "tip": "Você pode testar o Alto contraste, a fonte e o destaque do mouse aqui mesmo no site."
+  }
+]

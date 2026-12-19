@@ -1,0 +1,119 @@
+:root {
+  --font-scale: 1;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-base: 260ms;
+  --container-max: 1160px;
+
+  /* Cores pedagógicas das 6 equipes */
+  --team-rosa: #db2777;
+  --team-azul: #2563eb;
+  --team-verde: #059669;
+  --team-amarelo: #d97706;
+  --team-roxo: #7c3aed;
+  --team-laranja: #ea580c;
+
+  /* Padrão: Tema Claro */
+  --bg: #f5faf7;
+  --card: #ffffff;
+  --surface-soft: #ebf5f0;
+  --border: #d4e7de;
+  --border-width: 1px;
+  --text-primary: #0d1f18;
+  --text-secondary: #3f5d51;
+  --accent: #047857;
+  --accent-hover: #065f46;
+  --accent-contrast: #ffffff;
+  --badge-bg: #d1fae5;
+  --badge-text: #064e3b;
+  --danger-bg: #fef2f2;
+  --danger-border: #fecaca;
+  --danger-text: #991b1b;
+  --header-bg: #f5faf7;
+  --backdrop-bg: rgba(6, 19, 14, 0.62);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f5faf7;
+  --card: #ffffff;
+  --surface-soft: #ebf5f0;
+  --border: #d4e7de;
+  --border-width: 1px;
+  --text-primary: #0d1f18;
+  --text-secondary: #3f5d51;
+  --accent: #047857;
+  --accent-hover: #065f46;
+  --accent-contrast: #ffffff;
+  --badge-bg: #d1fae5;
+  --badge-text: #064e3b;
+  --danger-bg: #fef2f2;
+  --danger-border: #fecaca;
+  --danger-text: #991b1b;
+  --header-bg: #f5faf7;
+  --backdrop-bg: rgba(6, 19, 14, 0.62);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #06130e;
+  --card: #0b1f18;
+  --surface-soft: #112b22;
+  --border: rgba(16, 185, 129, 0.18);
+  --border-width: 1px;
+  --text-primary: #f3faf6;
+  --text-secondary: #a7c2b6;
+  --accent: #10b981;
+  --accent-hover: #34d399;
+  --accent-contrast: #03150e;
+  --badge-bg: rgba(16, 185, 129, 0.14);
+  --badge-text: #6ee7b7;
+  --danger-bg: #2a1215;
+  --danger-border: #7f1d1d;
+  --danger-text: #fca5a5;
+  --header-bg: #06130e;
+  --backdrop-bg: rgba(0, 0, 0, 0.78);
+}
+
+[data-theme='dark'][data-contrast='high'] {
+  color-scheme: dark;
+  --bg: #000000;
+  --card: #000000;
+  --surface-soft: #000000;
+  --border: #ffffff;
+  --border-width: 2px;
+  --text-primary: #ffffff;
+  --text-secondary: #ffffff;
+  --accent: #00ff9c;
+  --accent-hover: #6effc8;
+  --accent-contrast: #000000;
+  --badge-bg: #000000;
+  --badge-text: #00ff9c;
+  --danger-bg: #000000;
+  --danger-border: #ff8080;
+  --danger-text: #ff9999;
+  --header-bg: #000000;
+  --backdrop-bg: rgba(0, 0, 0, 0.9);
+}
+
+[data-theme='light'][data-contrast='high'] {
+  color-scheme: light;
+  --bg: #ffffff;
+  --card: #ffffff;
+  --surface-soft: #ffffff;
+  --border: #000000;
+  --border-width: 2px;
+  --text-primary: #000000;
+  --text-secondary: #000000;
+  --accent: #004d32;
+  --accent-hover: #003320;
+  --accent-contrast: #ffffff;
+  --badge-bg: #ffffff;
+  --badge-text: #004d32;
+  --danger-bg: #ffffff;
+  --danger-border: #7a0000;
+  --danger-text: #7a0000;
+  --header-bg: #ffffff;
+  --backdrop-bg: rgba(0, 0, 0, 0.85);
+}
